@@ -14,3 +14,5 @@
 6. Watch a movie about html (basic parts), css (artistic parts), and javascript (interactive parts)
 
 7. Brackets is where we can make our code. 
+
+8. Default name for a home page is index.html
