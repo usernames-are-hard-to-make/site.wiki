@@ -4,3 +4,5 @@
 [Link](https://gameof5.com/d.html#!/?teacher=9KXHxUezF3PDUdZgoG4optm4p6V2&cname=SummerIntro)
 
 2. Github Account
+
+3. Github repository and wiki
