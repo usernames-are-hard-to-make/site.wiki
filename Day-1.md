@@ -16,3 +16,5 @@
 7. Brackets is where we can make our code. 
 
 8. Default name for a home page is index.html
+
+9. We made code and uploaded it to Github.
