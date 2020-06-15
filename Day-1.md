@@ -6,3 +6,5 @@
 2. Github Account
 
 3. Github repository and wiki
+
+4. Files and Folders (never put a space in a file name)
