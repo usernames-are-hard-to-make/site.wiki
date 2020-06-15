@@ -12,3 +12,5 @@
 5. Create a "work" folder on desktop (this is where my files will go)
 
 6. Watch a movie about html (basic parts), css (artistic parts), and javascript (interactive parts)
+
+7. Brackets is where we can make our code. 
