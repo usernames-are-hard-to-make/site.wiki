@@ -11,4 +11,4 @@
 
 5. Create a "work" folder on desktop (this is where my files will go)
 
-6. Watch a movie about coding
+6. Watch a movie about html (the basic parts), css (the artistic parts), and javascript (interactive parts)
