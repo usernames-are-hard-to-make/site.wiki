@@ -8,3 +8,5 @@
 3. Github account, repository and wiki
 
 4. Files and Folders (never put a space in a file name)
+
+5. Create a "work" folder on desktop (this is where my files will go)
