@@ -2,8 +2,16 @@
 
 2. Show and tell wikis
 
-3. Images and links in HTML
+3. Quiz
 
-4. Using CSS to make styles and classes
+3. <img> image and <a> link in HTML
 
-5. My site: 
+4. inline an internal CSS (inline is style property inside a tag and internal is <style> tag with styles defined inside and then applied)
+
+5. How to make CSS class
+
+6. External CSS
+
+7. [My site](file:///Users/andrewlin/Desktop/Work/index.html)
+
+8. Quiz next class
