@@ -1,4 +1,4 @@
-#Day 2 Notes
+# Day 2 Notes
 
 1. Review day 1
 
