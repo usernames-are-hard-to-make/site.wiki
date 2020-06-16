@@ -4,7 +4,7 @@
 
 2. Show and tell wikis
 
-3. Quiz
+3. Quiz on what we learned in day 1
 
 3. <img> image and <a> link in HTML
 
