@@ -8,7 +8,7 @@
 
 3. `<img>` image, `<a href ""` link, `<_blank>` link goes to new tab, `<br>`break in text
 
-4. inline an internal CSS (inline is style property inside a tag and internal is <style> tag with styles defined inside and then applied)
+4. inline an internal CSS (inline is style property inside a tag and internal is `<style>` tag with styles defined inside and then applied)
 
 5. How to make CSS class
 
