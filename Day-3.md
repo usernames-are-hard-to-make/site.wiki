@@ -7,3 +7,5 @@
 3. [link](https://www.w3schools.com/howto/howto_js_topnav.asp) for how to make `topnav` bar
 
 4. external css is css on a different page than your html
+
+5. more pages for a multi-page website
