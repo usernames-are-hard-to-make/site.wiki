@@ -9,3 +9,5 @@
 4. external css is css on a different page than your html
 
 5. more pages for a multi-page website
+
+6. quiz next class
