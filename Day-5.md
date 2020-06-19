@@ -5,3 +5,5 @@
 2. Review of last class
 
 3. Edit and publish your github site
+
+4. show and tell of sites next week
