@@ -1,3 +1,5 @@
 # Day 5 Notes
 
-1. 
+1. Quiz and wiki check
+
+2. Review of last class
