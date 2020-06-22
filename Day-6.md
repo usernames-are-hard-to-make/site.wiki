@@ -8,4 +8,4 @@
 
 4. variables, alerts, and if statements in `<script>`
 
-5. there are different types of variables: strings (quotation marks) and numbers (integers or decimals)
+5. there are different types of variables: some of them are strings (quotation marks) and numbers (integers or decimals)
