@@ -35,6 +35,6 @@ if (x > 0) {
 
 5. math in javascript follows beams
 
-= is assigning a value
+6. common math operators
 
-== is checking if it is true
++, -, >, <, = (assigning value), == (testing equality), != (not equal), * (multiplication), / (division)
