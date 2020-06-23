@@ -38,3 +38,7 @@ if (x > 0) {
 6. common math operators
 
 +, -, >, <, = (assigning value), == (testing equality), != (not equal), * (multiplication), / (division)
+
+7. Search bar in topnav bar
+
+8. quiz next week
