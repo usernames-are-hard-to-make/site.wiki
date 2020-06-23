@@ -33,4 +33,8 @@ if (x > 0) {
 }
 ```
 
-5. math in javascript follows bedmas
+5. math in javascript follows beams
+
+= is assigning a value
+
+== is checking if it is true
