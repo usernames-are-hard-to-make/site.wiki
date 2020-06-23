@@ -11,3 +11,7 @@
 `age = 13; //this is an integer`
 
 `pi = 3.14; //this is a float`
+
+`old = false; //boolean data type`
+
+`cars = ['bmw,'ford', 'gmc']; //this is an array`
