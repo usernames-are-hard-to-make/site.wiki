@@ -20,6 +20,8 @@
 
 4. learned how to test conditions and change the flow of your program (normally programs are run sequential) 
 
+   you can have as many else if statements as required
+
 ```
 x = 5;
 if (x > 0) {
@@ -30,3 +32,5 @@ if (x > 0) {
    console.log("0");
 }
 ```
+
+5. math in javascript follows bedmas
