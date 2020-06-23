@@ -17,3 +17,16 @@
 `cars = ['bmw,'ford', 'gmc']; //this is an array`
 
 `alert(cars[0]); //this will return 'bmw'`
+
+4. learned how to test conditions and change the flow of your program (normally programs are run sequential) 
+
+```
+x = 5;
+if (x > 0) {
+   console.log("greater");
+} else if (x > 0) {
+   console.log("lesser");
+} else {
+   console.log("0");
+}
+```
