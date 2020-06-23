@@ -15,3 +15,5 @@
 `old = false; //boolean data type`
 
 `cars = ['bmw,'ford', 'gmc']; //this is an array`
+
+`alert(cars[0]); //this will return 'bmw'`
